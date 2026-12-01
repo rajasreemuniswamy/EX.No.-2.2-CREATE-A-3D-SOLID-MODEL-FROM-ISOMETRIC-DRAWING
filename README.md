@@ -39,7 +39,7 @@ Finally, check all the dimensions and features of the completed 3D model and sav
 
 
 
-      <img width="347" height="172" alt="Screenshot 2026-11-30 183211" src="https://github.com/user-attachments/assets/71d01685-8287-4f56-b265-962f77a37cb4" />
+<img width="347" height="172" alt="Screenshot 2026-11-30 183211" src="https://github.com/user-attachments/assets/71d01685-8287-4f56-b265-962f77a37cb4" />
 
 
 
