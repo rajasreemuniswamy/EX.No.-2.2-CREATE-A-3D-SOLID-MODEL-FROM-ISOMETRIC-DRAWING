@@ -9,104 +9,47 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+4. 2.5 Mbps or faster download; 500 Kbps or faster uploa**d 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+PROCEDURE:
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+1.Open Autodesk Fusion 360 and click on New Design. Select Create Sketch and choose the Top Plane. Draw a horizontal line of 56 mm and draw two concentric circles at both endpoints of the line to form the base flange. The inner circles should have a diameter of 16 mm, and the outer circles should have a radius of 18 mm. Now draw two horizontal lines above and below and join them with the two circles by using a tangent tool.Trim the rest of the lines.
+<img width="402" height="242" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/d0598232-8308-4723-b358-d01d668ce81c" />
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+                                       
+2.After completing the sketch, click on Finish Sketch and select Extrude. Extrude the required profile to a distance of 8 mm. Now, select the top face of the object and click on Create Sketch. Using the Two-Point Rectangle tool, draw a rectangle on the previously created object with a horizontal dimension of 40 mm and a vertical dimension of 10 mm.
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+<img width="440" height="158" alt="Screenshot 2026-11-30 212955" src="https://github.com/user-attachments/assets/08f0361e-3ca8-4f0c-a949-60a37b04fafb" />
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+                                        
+3.Click on Finish Sketch and extrude the rectangular profile 32 mm upwards. Again, select the top face and click on Create Sketch. Draw a vertical line of 32 mm from the 40 mm horizontal line. Using the endpoint of the vertical line as the centre, draw two concentric circles with an inner diameter of 20 mm and an outer diameter of 30 mm.
+Draw vertical lines from both ends of the 40 mm horizontal line and use the Tangent Constraint tool to connect the lines tangentially to the outer circle of diameter 30 mm. Then, use the Trim tool to remove the unwanted portions of the sketch.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+<img width="455" height="167" alt="Screenshot 2026-12-01 080427" src="https://github.com/user-attachments/assets/b10d5fb4-9d83-42ac-9d99-dc6209630c04" />
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+                                     
+4.Click on Finish Sketch and select Extrude. Extrude the required profile to a distance of 10 mm downwards. After extruding, select the top face of the extruded part and click on Create Sketch. Draw a circle of diameter 30 mm at the required position. Click on Finish Sketch and extrude the circular profile to a distance of 10 mm upwards, keeping the inner circular opening of diameter 20 mm.
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+<img width="432" height="151" alt="Screenshot 2026-11-30 194030" src="https://github.com/user-attachments/assets/e76ef59b-3e42-413b-9a58-93d7e8011bdf" />
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+Now, select Create Sketch and choose the required face of the base flange. Using the Two-Point Rectangle tool, draw a rectangle with a horizontal dimension of 12 mm and a vertical dimension of 26 mm. Click on Finish Sketch and extrude the rectangular profile to a distance of 32mm upwards.
+                                     
+5.After completing the extrusion, go to the Modify menu and select the Chamfer tool. Choose the required chamfer option, select the appropriate edges, and apply the chamfer with the specified dimensions. Click OK to complete the operation.
+Finally, check all the dimensions and features of the completed 3D model and save the design.Finally select the drawing menu and click from design and start giving the dimensions.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+<img width="347" height="172" alt="Screenshot 2026-11-30 183211" src="https://github.com/user-attachments/assets/71d01685-8287-4f56-b265-962f77a37cb4" />
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+SKETCH:
+<img width="517" height="286" alt="Screenshot 2026-12-01 070840" src="https://github.com/user-attachments/assets/3ae890ad-709a-4070-8b5c-0ab793859db7" />
 
-Output:
 
-## RESULT: 
-Thus, the 3D model is created from given isometric drawing.
+OUTPUT:
 
+<img width="508" height="217" alt="Screenshot 2026-12-01 080217" src="https://github.com/user-attachments/assets/249e632c-2578-4ef4-a446-4bf2f749bd4b" />
+
+
+RESULT:
+Thus, the 3D model is created from given isometric drawing. 
 
