@@ -37,17 +37,21 @@ Now, select Create Sketch and choose the required face of the base flange. Using
 5.After completing the extrusion, go to the Modify menu and select the Chamfer tool. Choose the required chamfer option, select the appropriate edges, and apply the chamfer with the specified dimensions. Click OK to complete the operation.
 Finally, check all the dimensions and features of the completed 3D model and save the design.Finally select the drawing menu and click from design and start giving the dimensions.
 
-<img width="347" height="172" alt="Screenshot 2026-11-30 183211" src="https://github.com/user-attachments/assets/71d01685-8287-4f56-b265-962f77a37cb4" />
+
+
+      <img width="347" height="172" alt="Screenshot 2026-11-30 183211" src="https://github.com/user-attachments/assets/71d01685-8287-4f56-b265-962f77a37cb4" />
 
 
 
 SKETCH:
-<img width="517" height="286" alt="Screenshot 2026-12-01 070840" src="https://github.com/user-attachments/assets/3ae890ad-709a-4070-8b5c-0ab793859db7" />
+
+
+<img width="517" height="326" alt="Screenshot 2026-12-01 070840" src="https://github.com/user-attachments/assets/3ae890ad-709a-4070-8b5c-0ab793859db7" />
 
 
 OUTPUT:
 
-<img width="508" height="217" alt="Screenshot 2026-12-01 080217" src="https://github.com/user-attachments/assets/249e632c-2578-4ef4-a446-4bf2f749bd4b" />
+<img width="508" height="317" alt="Screenshot 2026-12-01 080217" src="https://github.com/user-attachments/assets/249e632c-2578-4ef4-a446-4bf2f749bd4b" />
 
 
 RESULT:
