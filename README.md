@@ -1,5 +1,5 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
+## Date :14.11.26
 
 ## AIM: 
 
@@ -46,7 +46,7 @@ Finally, check all the dimensions and features of the completed 3D model and sav
 SKETCH:
 
 
-<img width="517" height="326" alt="Screenshot 2026-12-01 070840" src="https://github.com/user-attachments/assets/3ae890ad-709a-4070-8b5c-0ab793859db7" />
+<img width="517" height="316" alt="Screenshot 2026-12-01 070840" src="https://github.com/user-attachments/assets/3ae890ad-709a-4070-8b5c-0ab793859db7" />
 
 
 OUTPUT:
