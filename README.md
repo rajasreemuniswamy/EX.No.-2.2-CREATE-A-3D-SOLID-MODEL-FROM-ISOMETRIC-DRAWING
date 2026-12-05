@@ -46,7 +46,7 @@ Finally, check all the dimensions and features of the completed 3D model and sav
 SKETCH:
 
 
-<img width="517" height="316" alt="Screenshot 2026-12-01 070840" src="https://github.com/user-attachments/assets/3ae890ad-709a-4070-8b5c-0ab793859db7" />
+<img width="317" height="290" alt="Screenshot 2026-12-05 214834" src="https://github.com/user-attachments/assets/10ac358d-2a29-461e-bcc7-a32412776ca1" />
 
 
 OUTPUT:
