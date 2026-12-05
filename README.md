@@ -15,7 +15,7 @@ PROCEDURE:
 
 1.Open Autodesk Fusion 360 and click on New Design. Select Create Sketch and choose the Top Plane. Draw a horizontal line of 56 mm and draw two concentric circles at both endpoints of the line to form the base flange. The inner circles should have a diameter of 16 mm, and the outer circles should have a radius of 18 mm. Now draw two horizontal lines above and below and join them with the two circles by using a tangent tool.Trim the rest of the lines.
 
-  <img width="402" height="202" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/d0598232-8308-4723-b358-d01d668ce81c" />
+  <img width="402" height="199" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/d0598232-8308-4723-b358-d01d668ce81c" />
 
                                        
 2.After completing the sketch, click on Finish Sketch and select Extrude. Extrude the required profile to a distance of 8 mm. Now, select the top face of the object and click on Create Sketch. Using the Two-Point Rectangle tool, draw a rectangle on the previously created object with a horizontal dimension of 40 mm and a vertical dimension of 10 mm.
